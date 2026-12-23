@@ -1,0 +1,40 @@
+id,project,severity,issue,status,correction or remaining test
+MIS-001,Portfolio,High,Inventory mixes backup entries with earlier published revisions,Fixed,"List each current project path once with immutable GitHub URL, size and SHA-256."
+MIS-002,Portfolio,Medium,Landing page points to archived versions as primary downloads,Fixed,Link to current source folders and distinguish historical backups.
+MIS-003,Portfolio,Low,No consolidated audit trail,Fixed,"Add severity register, verification report and changed-path log."
+MIS-004,FMCG,High,Architecture misclassified public series as simulated INR,Fixed,Separate US benchmarks from invoice data in both architecture notes and diagram the model.
+MIS-005,FMCG,Low,Archive checksums did not cover the latest repository,Fixed,Add Current_SHA256.txt and link the live deliverables separately.
+MIS-006,FMCG,High,Power BI Desktop sign-off missing,Open,"Open PBIP on Windows, test visuals, DAX, filters and refresh against SQL, then export genuine PBIX and report screenshots."
+MIS-007,FMCG,Medium,Native Excel and Power Query sign-off missing,Open,"Test selectors, PivotTable refresh and M imports in desktop Excel. Check optional FMCG VBA separately."
+MIS-008,HR,High,"Data, SQL and PBIP trees available only inside backup",Fixed,Publish complete project directories alongside unchanged original archive.
+MIS-009,HR,Medium,Pivot caption implies sum for an average,Fixed,Use Period average in Review.xlsx and retain the average aggregation.
+MIS-010,HR,Medium,Operating Power Query could infer incorrect types or accept incomplete keys,Fixed,Declare types and add required-field and duplicate checks in Synthetic/Import.pq. Runtime test pending.
+MIS-011,HR,Medium,Incomplete refresh and operating SQL instructions,Fixed,"Add Documentation/Guide.md with data flow, definitions and reproduction steps."
+MIS-012,HR,Low,Archive checksums did not cover the latest repository,Fixed,Add Current_SHA256.txt and link the live deliverables separately.
+MIS-013,HR,High,Power BI Desktop sign-off missing,Open,"Open PBIP on Windows, test visuals, DAX, filters and refresh against SQL, then export genuine PBIX and report screenshots."
+MIS-014,HR,Medium,Native Excel and Power Query sign-off missing,Open,"Test selectors, PivotTable refresh and M imports in desktop Excel."
+MIS-015,Retail,High,"Data, SQL and PBIP trees available only inside backup",Fixed,Publish complete project directories alongside unchanged original archive.
+MIS-016,Retail,Medium,Pivot caption implies sum for an average,Fixed,Use Period average in Review.xlsx and retain the average aggregation.
+MIS-017,Retail,Medium,Operating Power Query could infer incorrect types or accept incomplete keys,Fixed,Declare types and add required-field and duplicate checks in Synthetic/Import.pq. Runtime test pending.
+MIS-018,Retail,Medium,Incomplete refresh and operating SQL instructions,Fixed,"Add Documentation/Guide.md with data flow, definitions and reproduction steps."
+MIS-019,Retail,Medium,Retail discount arithmetic risks integer division and undefined ratios,Fixed,Use decimal arithmetic and protect zero denominators. Current data still reconcile.
+MIS-020,Retail,Low,Archive checksums did not cover the latest repository,Fixed,Add Current_SHA256.txt and link the live deliverables separately.
+MIS-021,Retail,High,Power BI Desktop sign-off missing,Open,"Open PBIP on Windows, test visuals, DAX, filters and refresh against SQL, then export genuine PBIX and report screenshots."
+MIS-022,Retail,Medium,Native Excel and Power Query sign-off missing,Open,"Test selectors, PivotTable refresh and M imports in desktop Excel."
+MIS-023,Inventory,High,"Data, SQL and PBIP trees available only inside backup",Fixed,Publish complete project directories alongside unchanged original archive.
+MIS-024,Inventory,Medium,Pivot caption implies sum for an average,Fixed,Use Period average in Review.xlsx and retain the average aggregation.
+MIS-025,Inventory,Medium,Operating Power Query could infer incorrect types or accept incomplete keys,Fixed,Declare types and add required-field and duplicate checks in Synthetic/Import.pq. Runtime test pending.
+MIS-026,Inventory,Medium,Incomplete refresh and operating SQL instructions,Fixed,"Add Documentation/Guide.md with data flow, definitions and reproduction steps."
+MIS-027,Inventory,High,Stock quantities described as currency,Fixed,Use packs in scope and README.
+MIS-028,Inventory,Medium,Missing continuity control across periods,Fixed,"Add SQL 06 and Carry.csv. All 2,760 transitions pass."
+MIS-029,Inventory,Low,Archive checksums did not cover the latest repository,Fixed,Add Current_SHA256.txt and link the live deliverables separately.
+MIS-030,Inventory,High,Power BI Desktop sign-off missing,Open,"Open PBIP on Windows, test visuals, DAX, filters and refresh against SQL, then export genuine PBIX and report screenshots."
+MIS-031,Inventory,Medium,Native Excel and Power Query sign-off missing,Open,"Test selectors, PivotTable refresh and M imports in desktop Excel."
+MIS-032,Finance,High,"Data, SQL and PBIP trees available only inside backup",Fixed,Publish complete project directories alongside unchanged original archive.
+MIS-033,Finance,Medium,Pivot caption implies sum for an average,Fixed,Use Period average in Review.xlsx and retain the average aggregation.
+MIS-034,Finance,Medium,Operating Power Query could infer incorrect types or accept incomplete keys,Fixed,Declare types and add required-field and duplicate checks in Synthetic/Import.pq. Runtime test pending.
+MIS-035,Finance,Medium,Incomplete refresh and operating SQL instructions,Fixed,"Add Documentation/Guide.md with data flow, definitions and reproduction steps."
+MIS-036,Finance,High,No exception list comparing published and computed balances,Fixed,Add SQL 06 and Cash.csv. Preserve all 112 differences with the source series.
+MIS-037,Finance,Low,Archive checksums did not cover the latest repository,Fixed,Add Current_SHA256.txt and link the live deliverables separately.
+MIS-038,Finance,High,Power BI Desktop sign-off missing,Open,"Open PBIP on Windows, test visuals, DAX, filters and refresh against SQL, then export genuine PBIX and report screenshots."
+MIS-039,Finance,Medium,Native Excel and Power Query sign-off missing,Open,"Test selectors, PivotTable refresh and M imports in desktop Excel."
