@@ -1,10 +1,20 @@
 # MIS and Data Analytics Portfolio
 
+Five Excel reporting projects with public US benchmarks and separate simulated Indian operations. Open the operating workbook for the business case or download the ZIP for the datasets, PostgreSQL scripts, query results, reports and editable Power BI sources.
 
-| Repository | Business Domain | Public Benchmark Topic |
-|---|---|---|
-| [fmcg-sales-mis-bi](https://github.com/mohansai-analytics/fmcg-sales-mis-bi) | FMCG Sales Reporting | FMCG retail sales channels (unadjusted) |
-| [hr-workforce-mis](https://github.com/mohansai-analytics/hr-workforce-mis) | HR and Workforce Analytics | Nonfarm hires and separations (seasonally adjusted) |
-| [retail-sales-profitability](https://github.com/mohansai-analytics/retail-sales-profitability) | Retail Sales & Profitability | US retail corporation net margins (unadjusted) |
-| [inventory-supply-chain-mis](https://github.com/mohansai-analytics/inventory-supply-chain-mis) | Inventory & Supply Chain | Total business inventories and sales (seasonally adjusted) |
-| [financial-operational-mis](https://github.com/mohansai-analytics/financial-operational-mis) | Financial & Operational Reporting | US federal cash activity (unadjusted) |
+| Project | Public observations | Simulated inputs | Workbooks | Reports and data |
+|---|---:|---:|---|---|
+| [FMCG sales and distribution](https://github.com/mohansai-analytics/fmcg-sales-mis-bi) | 1,254 | 80,200 lines | [Operations](https://github.com/mohansai-analytics/fmcg-sales-mis-bi/blob/main/Operations.xlsx) · [Benchmark](https://github.com/mohansai-analytics/fmcg-sales-mis-bi/blob/main/Review.xlsx) | [PDF](https://github.com/mohansai-analytics/fmcg-sales-mis-bi/blob/main/Management.pdf) · [ZIP](https://github.com/mohansai-analytics/fmcg-sales-mis-bi/blob/main/FMCG_Sales_MIS.zip) |
+| [Workforce and payroll](https://github.com/mohansai-analytics/hr-workforce-mis) | 1,244 | 12,514 employee-months | [Operations](https://github.com/mohansai-analytics/hr-workforce-mis/blob/main/Operations.xlsx) · [Benchmark](https://github.com/mohansai-analytics/hr-workforce-mis/blob/main/Review.xlsx) | [PDF](https://github.com/mohansai-analytics/hr-workforce-mis/blob/main/Management.pdf) · [ZIP](https://github.com/mohansai-analytics/hr-workforce-mis/blob/main/HR_MIS.zip) |
+| [Retail profitability](https://github.com/mohansai-analytics/retail-sales-profitability) | 208 | 26,578 sales records | [Operations](https://github.com/mohansai-analytics/retail-sales-profitability/blob/main/Operations.xlsx) · [Benchmark](https://github.com/mohansai-analytics/retail-sales-profitability/blob/main/Review.xlsx) | [PDF](https://github.com/mohansai-analytics/retail-sales-profitability/blob/main/Management.pdf) · [ZIP](https://github.com/mohansai-analytics/retail-sales-profitability/blob/main/Retail_MIS.zip) |
+| [Inventory and supply chain](https://github.com/mohansai-analytics/inventory-supply-chain-mis) | 1,254 | 2,880 stock records | [Operations](https://github.com/mohansai-analytics/inventory-supply-chain-mis/blob/main/Operations.xlsx) · [Benchmark](https://github.com/mohansai-analytics/inventory-supply-chain-mis/blob/main/Review.xlsx) | [PDF](https://github.com/mohansai-analytics/inventory-supply-chain-mis/blob/main/Management.pdf) · [ZIP](https://github.com/mohansai-analytics/inventory-supply-chain-mis/blob/main/Inventory_MIS.zip) |
+| [Finance and operations](https://github.com/mohansai-analytics/financial-operational-mis) | 1,662 | 1,152 cost records | [Operations](https://github.com/mohansai-analytics/financial-operational-mis/blob/main/Operations.xlsx) · [Benchmark](https://github.com/mohansai-analytics/financial-operational-mis/blob/main/Review.xlsx) | [PDF](https://github.com/mohansai-analytics/financial-operational-mis/blob/main/Management.pdf) · [ZIP](https://github.com/mohansai-analytics/financial-operational-mis/blob/main/Finance_MIS.zip) |
+
+## Verification
+
+[Published files and archive contents](Published_Files.csv) includes the GitHub paths, project commits, sizes and SHA-256 checksums. The files in each ZIP retain their directory structure. Extract the archive before opening a Power BI project or running the SQL imports.
+
+* US Census Bureau, Bureau of Labor Statistics and Treasury series were collected via FRED. Each project includes the source identifiers, dates, units and cleaning checks. No public rows were removed.
+* The simulated FMCG case retains 80,000 invoice lines after removing 200 duplicates. The other simulations passed uniqueness and required-field checks without removals. Finance output and revenue are scenario assumptions.
+* PostgreSQL 16.2 results were reconciled with the source tables. The workbooks include dashboard controls and the benchmark workbook includes a PivotTable. Images show Excel sheets. Native Excel refresh and Power Query execution remain untested.
+* Power BI projects are distributed as PBIP source folders. Desktop rendering, DAX execution and PBIX export have not been verified. No PBIX file is included.
